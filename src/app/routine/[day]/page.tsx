@@ -269,7 +269,7 @@ export default function RoutinePlayerPage() {
               </h1>
             </div>
 
-            {currentExercise.isFireTest ? (
+            {('isFireTest' in currentExercise && currentExercise.isFireTest) ? (
               <div className="bg-[#1A0B0B] border border-red-500/20 rounded-3xl p-8 shadow-2xl flex flex-col items-center max-w-sm mx-auto w-full relative overflow-hidden">
                 <div className="absolute inset-0 bg-red-500/5 blur-xl pointer-events-none"></div>
                 <p className="text-left text-white/80 mb-10 text-sm leading-relaxed whitespace-pre-line w-full relative z-10">
@@ -277,7 +277,7 @@ export default function RoutinePlayerPage() {
                 </p>
                 <StopwatchTimer onStop={handleFireTestStop} />
               </div>
-            ) : currentExercise.isTimer ? (
+            ) : ('isTimer' in currentExercise && currentExercise.isTimer) ? (
               <div className="bg-surface border border-white/5 rounded-3xl p-8 shadow-2xl flex flex-col items-center max-w-sm mx-auto w-full">
                 {isTimerDone ? (
                   <motion.div 
