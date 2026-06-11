@@ -83,7 +83,7 @@ export default function LoginPage() {
           <h1 className="text-3xl font-black text-foreground mb-2">
             Protocolo
             <br />
-            <span className="text-primary">Mariana Barros</span>
+            <span className="text-primary">Dr. Machado</span>
           </h1>
           <p className="text-foreground/70 text-sm mt-4 leading-relaxed">
             O fim do vazamento venoso e da dependência de pílulas.<br/>

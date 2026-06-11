@@ -183,7 +183,7 @@ export default function DashboardPage() {
       <header className="px-6 py-8 flex justify-between items-center">
         <div>
           <h2 className="text-sm font-semibold text-primary tracking-wider uppercase">Protocolo</h2>
-          <h1 className="text-2xl font-black text-foreground">Mariana Barros</h1>
+          <h1 className="text-2xl font-black text-foreground">Dr. Machado</h1>
         </div>
         <div className="flex items-center gap-2">
           <button onClick={() => router.push('/library')} className="p-2 rounded-full bg-surface text-foreground/60 hover:text-primary transition-colors">
@@ -378,7 +378,7 @@ export default function DashboardPage() {
             </div>
             <h3 className="text-xl font-black text-foreground mb-2">Laudo de Alta Oficial</h3>
             <p className="text-sm text-foreground/70 mb-6">
-              Complete os 30 dias de blindagem pélvica para gerar seu certificado em PDF assinado pela Dra. Mariana.
+              Complete os 30 dias de blindagem pélvica para gerar seu certificado em PDF assinado pelo Dr. Machado.
             </p>
             
             {completedDays.length >= 30 ? (

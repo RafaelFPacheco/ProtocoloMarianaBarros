@@ -31,7 +31,7 @@ export async function generateCertificate(userName: string) {
   doc.setTextColor(45, 212, 191);
   doc.setFontSize(16);
   doc.setFont('helvetica', 'normal');
-  doc.text('Protocolo Mariana Barros', 148.5, 65, { align: 'center' });
+  doc.text('Protocolo Dr. Machado', 148.5, 65, { align: 'center' });
 
   // Body
   doc.setTextColor(255, 255, 255);
@@ -51,7 +51,7 @@ export async function generateCertificate(userName: string) {
   doc.setDrawColor(255, 255, 255);
   doc.line(100, 175, 197, 175);
   doc.setFontSize(12);
-  doc.text('Dra. Mariana Barros', 148.5, 182, { align: 'center' });
+  doc.text('Dr. Machado', 148.5, 182, { align: 'center' });
   doc.text('Especialista em Reabilitação Pélvica', 148.5, 188, { align: 'center' });
 
   // Date
